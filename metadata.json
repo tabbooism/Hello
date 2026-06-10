@@ -1,0 +1,6 @@
+{
+  "name": "Hello World",
+  "description": "A beautifully polished, interactive Hello World application featuring personalized greetings, elegant modern typography, fluid design, and smooth motion transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
